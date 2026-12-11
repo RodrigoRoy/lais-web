@@ -45,7 +45,9 @@ angular.module('laisApp', [
 	'SitiosCtrl', // Página de sitios
 	'PodcastCtrl', // Página de podcast
 	'VideoCtrl', // Página de podcast
-	'SeminariosCtrl', // Página de seminarios
+	// 'SeminariosCtrl', // Página de seminarios
+	'SeminarioDocumentalCtrl', // Página de Seminario Documental e Investigación
+	'SeminarioBitacoraCtrl', // Página de Seminario Bitácora Metodológica
 	'AboutCtrl', // Página acerca del LAIS
 
 	'authService', // Servicio para la autentificación de usuarios

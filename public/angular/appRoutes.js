@@ -165,9 +165,19 @@ angular.module('viewsRoutes', []).config(['$routeProvider', '$locationProvider',
 			controller: 'VideoController'
 		})
 
-		.when('/seminarios',{
-			templateUrl: 'angular/Views/pages/seminarios.html',
-			controller: 'SeminariosController'
+		// .when('/seminarios',{
+		// 	templateUrl: 'angular/Views/pages/seminarios.html',
+		// 	controller: 'SeminariosController'
+		// })
+
+		.when('/seminarioDocumental',{
+			templateUrl: 'angular/Views/pages/seminarioDocumental.html',
+			controller: 'SeminarioDocumentalController'
+		})
+
+		.when('/seminarioBitacora',{
+			templateUrl: 'angular/Views/pages/seminarioBitacora.html',
+			controller: 'SeminarioBitacoraController'
 		})
 
 		.when('/acerca',{
